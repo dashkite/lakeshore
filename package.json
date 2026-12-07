@@ -40,15 +40,15 @@
     "@dashkite/genie": "0.20.14",
     "@dashkite/genie-clean": "0.9.0",
     "@dashkite/genie-coffee": "0.9.0",
-    "@dashkite/genie-module": "^0.5.62",
+    "@dashkite/genie-module": "link:../genie-module",
     "@dashkite/genie-release": "0.5.0",
     "@dashkite/genie-watch": "0.5.0"
   },
   "dependencies": {
-    "@dashkite/belmont": "^0.3.31",
+    "@dashkite/belmont": "link:../belmont",
     "@dashkite/generic": "0.9.19",
-    "@dashkite/joy": "0.12.40",
-    "@dashkite/storage": "0.9.11",
-    "@dashkite/url-router": "0.9.17"
+    "@dashkite/joy": "link:../joy",
+    "@dashkite/storage": "link:../storage",
+    "@dashkite/url-router": "link:../router"
   }
 }
