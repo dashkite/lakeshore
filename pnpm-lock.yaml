@@ -42,6 +42,9 @@ importers:
       '@dashkite/genie-coffee':
         specifier: 0.9.0
         version: 0.9.0
+      '@dashkite/genie-lint':
+        specifier: link:../genie-lint
+        version: link:../genie-lint
       '@dashkite/genie-module':
         specifier: link:../genie-module
         version: link:../genie-module
