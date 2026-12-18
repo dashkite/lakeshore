@@ -34,7 +34,7 @@ factory =
       data = title: "New", body: "I'm a teapot"
       Storage.remove url
       Lakeshore.register url,
-        post: ( _, data ) -> 
+        post: ( _, data ) ->
           description: "created"
           content: data
           locator: name: "new", bindings: foo: "bar"

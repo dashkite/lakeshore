@@ -78,7 +78,7 @@ class Lakeshore extends Provider
           @publish name: "created", scope: "resource", value: ( response.content ? value )
         else
           name = Normalize.name response.description
-          @publish { name, scope: "response", value: ( response.content ? value ) }
+          @publish { name, scope: "response", value: ( response.content ? value )}
           @publish name: "failure", scope: "response", response: response
     else
       @publish
@@ -119,14 +119,14 @@ class Lakeshore extends Provider
         when "ok", "no content"
           @publish name: "value", scope: "resource", value: ( response.content ? value )
         when "created"
-          @publish 
+          @publish
             name: "created"
             scope: "resource"
             value: ( response.content ? value )
             locator: response.locator
         else
           name = Normalize.name response.description
-          @publish { name, scope: "response", value: ( response.content ? value ) }
+          @publish { name, scope: "response", value: ( response.content ? value )}
           @publish name: "failure", scope: "response", response: response
     else
       @publish
